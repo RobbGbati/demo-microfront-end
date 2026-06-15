@@ -1,0 +1,27 @@
+<main class="shell">
+  <header class="shell-header">
+    <h1>⚄ Micro-Frontend Todo</h1>
+    <p class="subtitle">Angular 21 · Native Federation — shell (host) sur le port 4200</p>
+    <p class="counter">
+      Tâches restantes : <strong>{{ store.remaining() }}</strong>
+    </p>
+  </header>
+
+  <section class="panel">
+    <h2>mfe-todo-form <small>remote · port 4202</small></h2>
+    @if (formComponent()) {
+      <ng-container *ngComponentOutlet="formComponent(); inputs: remoteInputs" />
+    } @else {
+      <p class="loading">Chargement du remote…</p>
+    }
+  </section>
+
+  <section class="panel">
+    <h2>mfe-todo-list <small>remote · port 4201</small></h2>
+    @if (listComponent()) {
+      <ng-container *ngComponentOutlet="listComponent(); inputs: remoteInputs" />
+    } @else {
+      <p class="loading">Chargement du remote…</p>
+    }
+  </section>
+</main>

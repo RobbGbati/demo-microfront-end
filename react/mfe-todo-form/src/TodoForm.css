@@ -1,0 +1,27 @@
+.todo-form {
+  display: flex;
+  gap: 0.5rem;
+  font-family: system-ui, sans-serif;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.todo-form button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #087ea4;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.todo-form button:hover {
+  background: #066688;
+}
